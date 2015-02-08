@@ -4,5 +4,5 @@ TODO:
 
 -- Went with the Notepad theme and updated it so multiple authors can post.
 
-1. Write some content
-1. Better company/site information
+2. Write some content
+3. Better company/site information
